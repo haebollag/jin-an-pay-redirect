@@ -1,6 +1,6 @@
 # jin-an-pay-redirect
 
-`https://pay.jin-an.kr` 으로 들어오면 **진안 빠망카드 지도** (`https://jinan-bamang-map.baze.cloud/`)로 자동 이동시키는 초경량 리다이렉트 페이지입니다.
+`https://pay.jin-an.kr` 으로 들어오면 **빠망아 도와줘!** (`https://ppamang.netlify.app/`)로 자동 이동시키는 초경량 리다이렉트 페이지입니다.
 
 - 운영: GitHub `haebollag/jin-an-pay-redirect` → Azure Static Web App **Free** 플랜 (추가 비용 0원, 자동 무료 SSL)
 - DNS: 가비아 `jin-an.kr` 의 `pay` CNAME → Static Web App 기본 호스트명
@@ -16,12 +16,12 @@
 
 ## 목적지 바꾸기
 
-`index.html` 의 세 곳(`meta refresh` URL, `link rel="canonical"`, `window.location.replace`, 본문 링크)을 바꿔 `main` 브랜치에 푸시하면 GitHub Actions가 자동으로 배포합니다.
+`index.html` 의 네 곳(`meta refresh` URL, `link rel="canonical"`, `window.location.replace`, 본문 링크)을 바꿔 `main` 브랜치에 푸시하면 GitHub Actions가 자동으로 배포합니다.
 
 ## 연결 정보
 
 | 항목 | 값 |
 | --- | --- |
 | 주소 | `https://pay.jin-an.kr/` (http 접속은 자동 HTTPS 전환) |
-| 목적지 | `https://jinan-bamang-map.baze.cloud/` |
+| 목적지 | `https://ppamang.netlify.app/` (빠망아 도와줘!) |
 | 소유 | 지역청년문화 사회적협동조합 해볼락 |
